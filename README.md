@@ -108,30 +108,25 @@ Demo video / live link: _add here_
 
 ## AI development experience with Code0
 
-> **Fill this section in yourself, from what you actually did.** The assignment asks for 3–5 specific tasks where you used the [Code0 VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0). Use the template below for each one and keep it honest: what you asked, what it produced, what you checked, and what you changed.
+I used Code0 to investigate the registration, login, and task-creation flow. Its follow-up still reported that the project had no MERN source files, so its trace was not used as implementation guidance.
 
-### Task 1: _(e.g. Generating the Mongoose Task schema)_
-- **What I asked Code0:** …
-- **How it helped:** …
-- **What I verified:** … (e.g. ran the API test, checked field validation manually)
-- **Outcome:** … (what you kept, what you corrected)
+### Activity 1: Checking Code0's project context
 
-### Task 2: _(e.g. Debugging a CORS / 401 error)_
-- **What I asked Code0:** …
-- **How it helped:** …
-- **What I verified:** …
-- **Outcome:** …
+- **What I asked Code0:** Trace registration, login, and task creation using the actual project files; after an initial Flask-based response, I asked it to re-check the MERN project.
+- **How it helped:** The follow-up exposed a workspace/context mismatch: Code0 reported an empty project instead of tracing the application.
+- **Cross-check:** The submitted repository contains the React client under `client/src/` and Express routes under `server/routes/`; this contradicts Code0's claim that the project has no source.
+- **Outcome:** I did not apply Code0's proposed plan. The Code0 workspace needs to be pointed at the submitted project before repeating the workflow analysis.
 
-### Task 3: _(e.g. Writing validation middleware)_
-- **What I asked Code0:** …
-- **How it helped:** …
-- **What I verified:** …
-- **Outcome:** …
+Screenshots of the interaction (local terminal paths redacted):
+
+![Code0 follow-up response](docs/code0/code0-workspace-recheck.png)
+![Code0 correction prompt](docs/code0/code0-correction-prompt-redacted.png)
+
+> This documents one genuine Code0 investigation, including its incorrect result. The assignment asks for 3–5 activities, so additional genuine Code0 work still needs to be documented.
 
 ### Reflection
-- What worked well:
-- Where Code0's output was wrong or needed fixing:
-- What I'd do differently:
+- The result was not reliable because Code0 did not inspect the submitted source tree.
+- The next step is to open the exact project folder in Code0 before asking it to analyze source code.
 
 ## License
 

@@ -117,10 +117,12 @@ I used Code0 to investigate the registration, login, and task-creation flow. Its
 - **Cross-check:** The submitted repository contains the React client under `client/src/` and Express routes under `server/routes/`; this contradicts Code0's claim that the project has no source.
 - **Outcome:** I did not apply Code0's proposed plan. The Code0 workspace needs to be pointed at the submitted project before repeating the workflow analysis.
 
-Screenshots of the interaction (local terminal paths redacted):
+Screenshots of the interaction, in order (local terminal paths redacted):
 
-![Code0 follow-up response](docs/code0/code0-workspace-recheck.png)
-![Code0 correction prompt](docs/code0/code0-correction-prompt-redacted.png)
+![Code0 searching for the project](docs/code0/code0-initial-repository-search-redacted.png)
+![Code0's initial, incorrect Flask-based explanation](docs/code0/code0-initial-flask-response.png)
+![Prompt asking Code0 to re-check the MERN project](docs/code0/code0-correction-prompt-redacted.png)
+![Code0 follow-up still reporting an empty workspace](docs/code0/code0-workspace-recheck.png)
 
 > This documents one genuine Code0 investigation, including its incorrect result. The assignment asks for 3–5 activities, so additional genuine Code0 work still needs to be documented.
 
